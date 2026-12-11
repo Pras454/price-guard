@@ -1,0 +1,33 @@
+contract 0xCF0489168ddCbe06Be3bf5d7B08A166284118B9E
+total before 0
+create_watch tx 0x38b7b866ed245baf1758a12e344d7b67804d7602409dd2580873c999d83e624a
+create_watch tx 0xcb6d736ae9e56d6b4f20a44a084f612eab0cfb56f5dbb801b94514df9100868e
+create_watch tx 0x0684bf808bd44988ebec1bc6a1e0a08e0dc2b462a67b2b1f54aefeff56667dc7
+resolve_watch tx 0x55e272168beef03f7158fe0b9c2e080b5192cd2129aa2e4410c95a69dd5377fa
+watch0 {
+  asset: 'BTC',
+  direction: 'above',
+  outcome: 'triggered',
+  source_url: 'https://api.coinbase.com/v2/prices/BTC-USD/spot',
+  status: 'resolved',
+  threshold_usd: 1000
+}
+resolve_watch tx 0x48ec29592a5e008e38075ccac5e88cd02f9e31cde9e967aa2f7892f4ebe0046c
+watch1 {
+  asset: 'BTC',
+  direction: 'above',
+  outcome: 'not_triggered',
+  source_url: 'https://api.coinbase.com/v2/prices/BTC-USD/spot',
+  status: 'resolved',
+  threshold_usd: 10000000
+}
+cancel_watch tx 0x49541b5cd96504371b6adf723095893b52ff8452e50a375a81f904370a623eed
+watch2 {
+  asset: 'BTC',
+  direction: 'below',
+  outcome: '',
+  source_url: 'https://api.coinbase.com/v2/prices/BTC-USD/spot',
+  status: 'cancelled',
+  threshold_usd: 1000
+}
+total after 3
