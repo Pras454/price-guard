@@ -1,0 +1,16 @@
+{
+  "name": "price-guard",
+  "version": "1.0.0",
+  "description": "PriceGuard GenLayer Intelligent Contract: on-chain price-condition guard with consensus resolve lifecycle",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "node deploy.mjs",
+    "test": "node test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "genlayer-js": "^2.2.0"
+  }
+}
